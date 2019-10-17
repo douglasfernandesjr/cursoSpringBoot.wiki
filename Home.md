@@ -9,12 +9,9 @@ A proposta deste repositório é criar um tutorial passo a passo para ensinar Sp
 
 # [Glossário](https://github.com/douglasfernandesjr/papSpringBoot/wiki)
 ## Introdução
-1. [Configuração](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/00_configuracao)
-2. [Hello World](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/00_helloworld)
-3. [Primeira Entidade](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/01_primeiraentidade)
-4. [Primeira Página](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/02_primeirapagina)
-5. [Primeiro Rest](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/03_primeirorest)
-6. [Swagger](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/04_swagger)
+1. [Configuração](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/configuracao)
+2. [Hello World](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/helloworld)
+3. [Swagger](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/swagger)
 ## Spring Security
 6. [Spring Security](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/05_introsecurity)
 7. [Security em API REST](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/06_restsecurity)

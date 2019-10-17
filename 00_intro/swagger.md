@@ -1,6 +1,10 @@
 # Configurando o Swagger!
 
-Começamos este passo na branch [topicos/t4/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t4/p1), e vamos concluir na branch [topicos/t5/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t5/p1).
+O Swagger é um interface padrão para API Restful. 
+
+Vamos adicionar ele no projeto, para ficar simples documentar nossa api.
+
+Começamos este passo na branch [00/02](https://github.com/douglasfernandesjr/cursoSpringBoot/tree/00/02).
 
 ## Passo a Passo:
 1. Vamos editar o arquivo pom.xml, para adicionar duas novas dependencias
