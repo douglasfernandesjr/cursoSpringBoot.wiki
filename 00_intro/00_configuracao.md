@@ -10,7 +10,7 @@ Primeiro instale o JDK [Link para página de download](https://www.oracle.com/te
 
 ### Variáveis de Ambiente
 
-Para este passo irá mudar dependendo do seu sistema operacional.
+Este passo irá mudar dependendo do seu sistema operacional.
 
 Configure as seguintes variáveis de Ambiente:
 - JAVA_HOME : caminho para o jdk ( por exemplo : C:\Program Files\Java\jdk1.8.0_211)
