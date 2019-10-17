@@ -35,4 +35,4 @@ Para começar, vou listar alguns links importantes:
 - [Building a RESTful Web Service](https://spring.io/guides/gs/rest-service)
 
 
-Depois ter o ambiente configurado, instalado uma IDE, siga para o próximo passo: [Hello World](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/01_helloworld)
+Depois ter o ambiente configurado, instalado uma IDE, siga para o próximo passo: [Hello World](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/helloworld)
