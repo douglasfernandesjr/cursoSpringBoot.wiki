@@ -49,5 +49,6 @@ No swagger é possível melhorar a documentação, usando as anotações em noss
 
 1.  Edite a Classe  _ValueController_. [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/03...00/04#diff-ac8f6b9a3a26c44f0e34c56d89420cac).  [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/00/04/demo/src/main/java/com/example/demo/controller/ValueController.java).
 
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/03...00/04)
 
 Siga para o próximo tópico: [Preparar API](https://github.com/douglasfernandesjr/papSpringBoot/wiki/prepara)
