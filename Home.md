@@ -4,7 +4,7 @@ Material feito originalmente para o curso de introdução ao  Spring / Spring Bo
 
 
 
-A proposta deste repositório é criar um tutorial passo a passo para ensinar Spring. A versão que está sendo usada para a construção deste tutorial é o **Spring Boot 2.20** com **Spring 5**.
+A proposta deste repositório é criar um tutorial passo a passo para ensinar Spring. A versão que está sendo usada para a construção deste tutorial é o **Spring Boot 2.19** com **Spring 5**.
 
 
 # [Glossário](https://github.com/douglasfernandesjr/papSpringBoot/wiki)
@@ -12,14 +12,9 @@ A proposta deste repositório é criar um tutorial passo a passo para ensinar Sp
 1. [Configuração](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/configuracao)
 2. [Hello World](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/helloworld)
 3. [Swagger](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/swagger)
-## Spring Security
-6. [Spring Security](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/05_introsecurity)
-7. [Security em API REST](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/06_restsecurity)
-## REST
-8. [Validação em REST](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/07_restvalidation)
-9. [Teste Automatizados](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/08_resttests)
-## Data
-10. [Validação em REST](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/09_customquery)
+4. [Preparando a estrutura](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/preparar)
+## API
+5. [Primeiro End Point](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/primeiroendpoint)
+6. [End Point Completo](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/endpointcompleto)
 ## Testes
-11. [Unit Test](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/10_unittest)
-12. [Integration Test](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/11_integrationtest)
+7. [Unit Test](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/unittest)
