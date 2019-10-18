@@ -34,7 +34,7 @@ Vamos editar o arquivo pom.xml, para adicionar duas novas dependências
 ```
 
 ## Configurando.
-1. Vamos editar o _application.properties_, que está no caminho _demo/src/main/resources/_. [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/02...00/03#diff-09bb9d8b6760d70fb9724d5ff90bacba). [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/00/03/demo/src/main/resources/application.properties)
+1. Vamos editar o _application.properties_, que está no caminho _demo/src/main/resources/_. [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/02...00/03#diff-2f9378c536c21abf90c8d22c548157c3). [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/00/03/demo/src/main/resources/application.properties)
 - A proposta é demonstrar como conseguimos obter dados no properties.
 2. Crie a package: _com.example.demo.config.
 3. Dentro da package _com.example.demo.config_, criem uma nova classe _SwaggerConfig_. [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/00/03/demo/src/main/java/com/example/demo/config/SwaggerConfig.java).
