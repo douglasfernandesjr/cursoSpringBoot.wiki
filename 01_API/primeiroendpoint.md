@@ -12,6 +12,8 @@ Começamos este passo na branch [00/end](https://github.com/douglasfernandesjr/c
 
 ## Configurando o spring
 1. Edite o arquivo _build.gradle_. [Diff](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/end...01/00#diff-4164ff7a0fe340f7c053d921b76f5e3a). [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/build.gradle).
+- Aqui configuramos o JPA e o Acesso ao SQLServer.
+- Também configuramos o ModelMapper
 2. Vamos editar o _application.properties_, que está no caminho _demo/src/main/resources/_. [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/end...01/00#diff-2f9378c536c21abf90c8d22c548157c3). [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/resources/application.properties).
 - Use a connection string do seu banco de dados.
 
@@ -23,8 +25,9 @@ Começamos este passo na branch [00/end](https://github.com/douglasfernandesjr/c
 
 
 ## Criando o Serviço
-5. Na package _com.example.demo.service_ crie a classe _SupplierService_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/service/SupplierService.java).
+5. Na package _com.example.demo.config_ crie a classe _MapperConfig_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/config/MapperConfig.java).
+6. Na package _com.example.demo.service_ crie a classe _SupplierService_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/service/SupplierService.java).
 
 ## Criando o Controller
-6. Na package _com.example.demo.util_ crie a classe _Paths_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/util/Paths.java).
-7. Na package _com.example.demo.controller_ crie a classe _SupplierController_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/controller/SupplierController.java).
+7. Na package _com.example.demo.util_ crie a classe _Paths_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/util/Paths.java).
+8. Na package _com.example.demo.controller_ crie a classe _SupplierController_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/controller/SupplierController.java).
