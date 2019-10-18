@@ -1,13 +1,17 @@
 # Configurando o Swagger!
 
-O Swagger é um interface padrão para API Restful. 
+O Swagger é um interface padrão para API, pode ser usado como documentação e ferramentas. 
 
-Vamos adicionar ele no projeto, para ficar simples documentar nossa api.
+
 
 Começamos este passo na branch [00/02](https://github.com/douglasfernandesjr/cursoSpringBoot/tree/00/02).
 
-## Passo a Passo:
-1. Vamos editar o arquivo pom.xml, para adicionar duas novas dependencias
+## Adicionar as dependências.
+
+Vamos adicionar ele no projeto,
+
+### Adicionar no Maven:
+Vamos editar o arquivo pom.xml, para adicionar duas novas dependências
 ```
 	    <dependency>
 			<groupId>io.springfox</groupId>
@@ -18,13 +22,25 @@ Começamos este passo na branch [00/02](https://github.com/douglasfernandesjr/cu
 		<dependency>
 			<groupId>io.springfox</groupId>
 			<artifactId>springfox-swagger-ui</artifactId>
-			<version>2.8.0</version>
+			<version>2.9.2</version>
 		</dependency>
 ```
-2. Dentro da package _com.example.demo.configuration_, criem uma nova classe _SwaggerConfig_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t5/p1/demo/src/main/java/com/example/demo/configuration/SwaggerConfig.java).
 
-3. Acessem [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html)
+### Adicionar no Gradle:
+Vamos editar o arquivo pom.xml, para adicionar duas novas dependências
+```
+	compile 'io.springfox:springfox-swagger2:2.9.2'
+	compile 'io.springfox:springfox-swagger-ui:2.9.2'
+```
 
-Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t4/p1...topicos/t5/p1)
+## Configurando.
+1. Vamos editar o _application.properties_, que está no caminho _demo/src/main/resources/_. [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/02...00/03#diff-09bb9d8b6760d70fb9724d5ff90bacba). [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/00/03/demo/src/main/resources/application.properties)
+- A proposta é demonstrar como conseguimos obter dados no properties.
+2. Crie a package: _com.example.demo.config.
+3. Dentro da package _com.example.demo.config_, criem uma nova classe _SwaggerConfig_. [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/00/03/demo/src/main/java/com/example/demo/config/SwaggerConfig.java).
+- _SwaggerConfig_ é a configuração responsável pelo Swagger.
+4. Acesse [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html)
+
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/02...00/03)
 
 Siga para o próximo tópico: [Spring Security](https://github.com/douglasfernandesjr/papSpringBoot/wiki/05_introsecurity)

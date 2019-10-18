@@ -6,7 +6,7 @@ Vamos inicializar o projeto usando o [Spring Initializr](https://start.spring.io
 
 - **Project**: Gradlen Project
 - **Language**: Java
-- **Spring Boot**: 2.2.0
+- **Spring Boot**: 2.1.9
 - **Project Metadata / Packaging**: Jar
 - **Project Metadata / Java Version**: 8
 - **Dependencies** : Spring Web, Lombok, Spring Hateoas.
@@ -20,7 +20,7 @@ Agora vamos criar uma serviço REST retornar dados
 Começamos este passo na branch [00/01](https://github.com/douglasfernandesjr/cursoSpringBoot/tree/00/01).
 
 ## Primeiro Controller
-1.  Criar a package: _com.example.demo.controller_.
+1.  Crie a package: _com.example.demo.controller_.
 2.  Dentro da package criada, criem uma nova classe _ValueController_. [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/00/02/demo/src/main/java/com/example/demo/controller/ValueController.java).
 
 
