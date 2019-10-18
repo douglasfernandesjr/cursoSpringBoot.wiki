@@ -43,4 +43,11 @@ Vamos editar o arquivo pom.xml, para adicionar duas novas dependências
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/02...00/03)
 
-Siga para o próximo tópico: [Spring Security](https://github.com/douglasfernandesjr/papSpringBoot/wiki/05_introsecurity)
+## Adicionando mais Detalhes
+
+No swagger é possível melhorar a documentação, usando as anotações em nosso controller. Neste projeto na configuração retiramos as configurações padrões através do _.useDefaultResponseMessages(false) //_. Assim podemos exibir somente o que é necessário.
+
+1.  Edite a Classe  _ValueController_. [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/03...00/04#diff-ac8f6b9a3a26c44f0e34c56d89420cac).  [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/00/04/demo/src/main/java/com/example/demo/controller/ValueController.java).
+
+
+Siga para o próximo tópico: [Preparar API](https://github.com/douglasfernandesjr/papSpringBoot/wiki/prepara)
