@@ -39,7 +39,7 @@ Vamos editar o arquivo pom.xml, para adicionar duas novas dependências
 2. Crie a package: _com.example.demo.config.
 3. Dentro da package _com.example.demo.config_, criem uma nova classe _SwaggerConfig_. [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/00/03/demo/src/main/java/com/example/demo/config/SwaggerConfig.java).
 - _SwaggerConfig_ é a configuração responsável pelo Swagger.
-4. Acesse [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html)
+4. Execute o projeto, e acesse [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html)
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/02...00/03)
 
