@@ -1,4 +1,4 @@
-# Primeiro EndPoint Completo.
+# Primeiro EndPoint.
 
 Nosso primeiro passo será criar uma entidade simples para listagem de fornecedores.
 
@@ -7,8 +7,6 @@ Nosso primeiro passo será criar uma entidade simples para listagem de fornecedo
 **Importante**: Este projeto foi feito usando Gradle, desta forma a configuração é no arquivo  _build.gradle_
 
 Começamos este passo na branch [00/end](https://github.com/douglasfernandesjr/cursoSpringBoot/tree/00/end).
-
-
 
 ## Configurando o spring
 1. Edite o arquivo _build.gradle_. [Diff](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/end...01/00#diff-4164ff7a0fe340f7c053d921b76f5e3a). [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/build.gradle).
@@ -25,9 +23,13 @@ Começamos este passo na branch [00/end](https://github.com/douglasfernandesjr/c
 
 
 ## Criando o Serviço
-5. Na package _com.example.demo.config_ crie a classe _MapperConfig_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/config/MapperConfig.java).
-6. Na package _com.example.demo.service_ crie a classe _SupplierService_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/service/SupplierService.java).
+1. Na package _com.example.demo.config_ crie a classe _MapperConfig_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/config/MapperConfig.java).
+2. Na package _com.example.demo.service_ crie a classe _SupplierService_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/service/SupplierService.java).
 
 ## Criando o Controller
-7. Na package _com.example.demo.util_ crie a classe _Paths_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/util/Paths.java).
-8. Na package _com.example.demo.controller_ crie a classe _SupplierController_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/controller/SupplierController.java).
+1. Na package _com.example.demo.util_ crie a classe _Paths_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/util/Paths.java).
+2. Na package _com.example.demo.controller_ crie a classe _SupplierController_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/controller/SupplierController.java).
+
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/end...01/00)
+
+Siga para o próximo tópico: [End Point Completo](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/endpointcompleto)

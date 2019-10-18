@@ -2,10 +2,7 @@ Bem Vindo(a) a Wiki!
 
 Material feito originalmente para o curso de introdução ao  Spring / Spring Boot, focado no desenvolvimento de APIs, ministrado na Iteris.
 
-
-
 A proposta deste repositório é criar um tutorial passo a passo para ensinar Spring. A versão que está sendo usada para a construção deste tutorial é o **Spring Boot 2.19** com **Spring 5**.
-
 
 # [Glossário](https://github.com/douglasfernandesjr/papSpringBoot/wiki)
 ## Introdução
