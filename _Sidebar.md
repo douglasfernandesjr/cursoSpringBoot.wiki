@@ -3,14 +3,10 @@
 1. [Configuração](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/configuracao)
 2. [Hello World](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/helloworld)
 3. [Swagger](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/swagger)
-## Spring Security
+3. [ Preparando a estrutura](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/preparar)
+## API
 6. [Spring Security](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/05_introsecurity)
 7. [Security em API REST](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/06_restsecurity)
-## REST
+## Testes
 8. [Validação em REST](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/07_restvalidation)
 9. [Teste Automatizados](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/08_resttests)
-## Data
-10. [Validação em REST](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/09_customquery)
-## Testes
-11. [Unit Test](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/10_unittest)
-12. [Integration Test](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/11_integrationtest)

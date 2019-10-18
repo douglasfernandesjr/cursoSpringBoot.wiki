@@ -27,7 +27,7 @@ Vamos editar o arquivo pom.xml, para adicionar duas novas dependências
 ```
 
 ### Adicionar no Gradle:
-Vamos editar o arquivo pom.xml, para adicionar duas novas dependências
+Vamos editar o arquivo build.gradle, para adicionar duas novas dependências
 ```
 	compile 'io.springfox:springfox-swagger2:2.9.2'
 	compile 'io.springfox:springfox-swagger-ui:2.9.2'
@@ -47,8 +47,10 @@ Para ver as alterações completas [DIFF das alterações](https://github.com/do
 
 No swagger é possível melhorar a documentação, usando as anotações em nosso controller. Neste projeto na configuração retiramos as configurações padrões através do _.useDefaultResponseMessages(false) //_. Assim podemos exibir somente o que é necessário.
 
+Para mais informações sobre formas de documentação veja a [Documentação do Swagger](https://github.com/swagger-api/swagger-core/wiki/Swagger-2.X---Annotations)
+
 1.  Edite a Classe  _ValueController_. [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/03...00/04#diff-ac8f6b9a3a26c44f0e34c56d89420cac).  [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/00/04/demo/src/main/java/com/example/demo/controller/ValueController.java).
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/03...00/04)
 
-Siga para o próximo tópico: [Preparar API](https://github.com/douglasfernandesjr/papSpringBoot/wiki/prepara)
+Siga para o próximo tópico: [Preparar API](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/prepara)
