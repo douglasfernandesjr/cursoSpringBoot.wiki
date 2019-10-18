@@ -24,3 +24,7 @@ Começamos este passo na branch [01/00](https://github.com/douglasfernandesjr/cu
 
 ## Criando o Controller
 1. Na package _com.example.demo.controller_ crie a classe _ProducController_. [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/01/demo/src/main/java/com/example/demo/controller/ProducController.java).
+
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/01/00...01/01)
+
+Siga para o próximo tópico: [End Point Completo](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/unittest)
