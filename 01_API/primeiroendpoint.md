@@ -11,13 +11,13 @@ Começamos este passo na branch [00/end](https://github.com/douglasfernandesjr/c
 
 
 ## Configurando o spring
-1. Edite o arquivo _build.gradle_. [Diff](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/end...01/00#diff-4164ff7a0fe340f7c053d921b76f5). [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/build.gradle).
+1. Edite o arquivo _build.gradle_. [Diff](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/end...01/00#diff-4164ff7a0fe340f7c053d921b76f5e3a). [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/build.gradle).
 2. Vamos editar o _application.properties_, que está no caminho _demo/src/main/resources/_. [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/end...01/00#diff-2f9378c536c21abf90c8d22c548157c3). [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/resources/application.properties).
 - Use a connection string do seu banco de dados.
 
 ## Criando o Acesso a Dados
 1. Na package _com.example.demo.domain.entities_ crie a classe _Supplier_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/domain/entities/Supplier.java).
-2. Na package _com.example.demo.domain.dto.response_ crie a classe _SupplierListResponse_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/domain/dto/response/Supplier.java).
+2. Na package _com.example.demo.domain.dto.response_ crie a classe _SupplierListResponse_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/domain/dto/response/SupplierListResponse.java).
 3. Na package _com.example.demo.domain.mapper_ crie a classe _SupplierMapper_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/domain/mapper/SupplierMapper.java).
 4. Na package _com.example.demo.repository_ crie a classe _SupplierRepository_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/repository/Supplier.java).
 
