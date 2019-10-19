@@ -19,7 +19,7 @@ Começamos este passo na branch [00/end](https://github.com/douglasfernandesjr/c
 1. Na package _com.example.demo.domain.entities_ crie a classe _Supplier_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/domain/entities/Supplier.java).
 2. Na package _com.example.demo.domain.dto.response_ crie a classe _SupplierListResponse_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/domain/dto/response/SupplierListResponse.java).
 3. Na package _com.example.demo.domain.mapper_ crie a classe _SupplierMapper_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/domain/mapper/SupplierMapper.java).
-4. Na package _com.example.demo.repository_ crie a classe _SupplierRepository_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/repository/Supplier.java).
+4. Na package _com.example.demo.repository_ crie a classe _SupplierRepository_ [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/00/demo/src/main/java/com/example/demo/repository/SupplierRepository.java).
 
 
 ## Criando o Serviço
