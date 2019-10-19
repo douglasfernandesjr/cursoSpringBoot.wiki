@@ -53,4 +53,4 @@ Para mais informações sobre formas de documentação veja a [Documentação do
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/00/03...00/04)
 
-Siga para o próximo tópico: [Preparar API](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/prepara)
+Siga para o próximo tópico: [Preparar API](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/preparar)
