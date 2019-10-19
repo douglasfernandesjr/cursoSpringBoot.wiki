@@ -27,3 +27,10 @@ Todos os testes são feitos _demo/src/test/java/_. Aonde teremos que criar novam
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/01/end...02/00)
 
+## Extra Configurando o Jacoco
+
+1. Edite o arquivo _build.gradle_. [Diff](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/02/00...02/01#diff-4164ff7a0fe340f7c053d921b76f5e3a). [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/02/01/demo/build.gradle).
+2. Na pasta do projeto ( dentro da pasta demo), execute o seguinte comando: _./gradlew build jacocoTestReport_
+- Este comando vai gerar a pasta _/demo/build/reports/jacoco_. Agora temos a cobertura dos nossos testes.
+- Dentro da pasta _/demo/build/reports_ também temos o resultados dos testes
+
