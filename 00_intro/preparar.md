@@ -17,7 +17,5 @@ Lista de packages importantes:
 ## Configurações Padrões
 1. Dentro da package _com.example.demo.exception_, criem uma nova classe _DataNotFoundException_. [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/00/05/demo/src/main/java/com/example/demo/exception/DataNotFoundException.java). 
 
-Configurar model Mapper.
-
-Proximo passo.
+Siga para o próximo tópico: [Primeiro End Point](https://github.com/douglasfernandesjr/cursoSpringBoot/wiki/primeiroendpoint)
 
