@@ -4,7 +4,7 @@ Agora a ideia é gerar unit tests simples.
 
 Começamos este passo na branch [01/end](https://github.com/douglasfernandesjr/cursoSpringBoot/tree/01/end).
 
-Todos os testes são feitos _demo/src/test/java/_. Aonde será criado novamente as packages
+Todos os testes são feitos _demo/src/test/java/_. Aonde teremos que criar novamente as packages.
 
 ## Alteração Base
 1. Altere a classe _DemoApplicationTests_. [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/01/end...02/00#diff-5035738cdeb01cccf16440bdf06d294a). [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/01/demo/src/test/java/com/example/demo/DemoApplicationTests.java).
