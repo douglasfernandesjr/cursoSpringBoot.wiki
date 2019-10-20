@@ -23,7 +23,7 @@ Começamos este passo na branch [01/00](https://github.com/douglasfernandesjr/cu
 2. Na package _com.example.demo.service_ crie a classe _ProductService_. [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/01/demo/src/main/java/com/example/demo/service/ProductService.java).
 
 ## Criando o Controller
-1. Na package _com.example.demo.controller_ crie a classe _ProducController_. [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/01/demo/src/main/java/com/example/demo/controller/ProducController.java).
+1. Na package _com.example.demo.controller_ crie a classe _ProductController_. [Arquivo final](https://github.com/douglasfernandesjr/cursoSpringBoot/blob/01/01/demo/src/main/java/com/example/demo/controller/ProductController.java).
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/cursoSpringBoot/compare/01/00...01/01)
 
